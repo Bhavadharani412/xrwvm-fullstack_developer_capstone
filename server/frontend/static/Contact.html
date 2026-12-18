@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us - Best Cars Dealership</title>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="/static/bootstrap.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            background-color: darkturquoise;
+            height: 1in;
+        }
+
+        .navbar h2 {
+            padding-right: 5%;
+            font-weight: 600;
+            color: #17324d;
+        }
+
+        .navbar .nav-link {
+            font-size: larger;
+            color: #17324d;
+        }
+
+        .navbar .nav-link:hover {
+            color: white;
+        }
+
+        .navbar .nav-link.active {
+            color: white;
+            font-weight: bold;
+        }
+
+        /* Main Contact Card */
+        .contact-card {
+            width: 80%;
+            margin: auto;
+            margin-top: 3%;
+            margin-bottom: 3%;
+            padding: 30px;
+            border: 1px solid #cccccc;
+            border-radius: 35px;
+            box-shadow: 2px 3px 5px gray;
+            background-color: white;
+        }
+
+        /* Dealership Image */
+        .showroom-image {
+            display: block;
+            width: 60%;
+            height: 2.2in;
+            object-fit: cover;
+            margin: auto;
+        }
+
+        .contact-divider {
+            border: none;
+            border-top: 1px solid #cccccc;
+            margin-top: 25px;
+            margin-bottom: 25px;
+        }
+
+        /* Lower Contact Section */
+        .contact-content {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-around;
+            width: 100%;
+            margin: auto;
+            min-height: 2.2in;
+        }
+
+        /* Left Image */
+        .contact-image {
+            width: 45%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .contact-image img {
+            width: 180px;
+            height: 180px;
+            object-fit: contain;
+        }
+
+        /* Vertical Divider */
+        .vertical-divider {
+            width: 2px;
+            height: 2.2in;
+            background-color: #444444;
+        }
+
+        /* Right Contact Information */
+        .contact-details {
+            width: 48%;
+            text-align: center;
+            color: cornflowerblue;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .contact-details p {
+            margin: 3px 0;
+        }
+
+        .contact-details strong {
+            font-weight: bold;
+        }
+
+        .contact-details a {
+            color: cornflowerblue;
+            text-decoration: none;
+        }
+
+        .contact-details a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive Design */
+        @media screen and (max-width: 768px) {
+
+            .contact-card {
+                width: 95%;
+                padding: 15px;
+                border-radius: 20px;
+            }
+
+            .showroom-image {
+                width: 100%;
+                height: 180px;
+            }
+
+            .contact-content {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .contact-image,
+            .contact-details {
+                width: 100%;
+            }
+
+            .vertical-divider {
+                width: 80%;
+                height: 2px;
+            }
+
+            .contact-details {
+                font-size: 15px;
+            }
+
+            .navbar {
+                height: auto;
+                min-height: 75px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+
+        <div class="container-fluid">
+
+            <h2 style="padding-right: 5%;">Dealerships</h2>
+
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarText"
+                aria-controls="navbarText"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarText">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           aria-current="page"
+                           href="/">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="/about/">
+                            About Us
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active"
+                           href="/contact/">
+                            Contact Us
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Main Contact Card -->
+    <div class="contact-card">
+
+        <!-- Dealership Showroom Image -->
+        <div class="showroom">
+
+            <img
+                class="showroom-image"
+                src="/static/car_dealership.jpg"
+                alt="Best Cars Dealership Showroom">
+
+        </div>
+
+
+        <hr class="contact-divider">
+
+
+        <!-- Contact Information Section -->
+        <div class="contact-content">
+
+            <!-- Customer Support Image -->
+            <div class="contact-image">
+
+                <img
+                    src="/static/contactus.png"
+                    alt="Customer Support">
+
+            </div>
+
+
+            <!-- Vertical Divider -->
+            <div class="vertical-divider"></div>
+
+
+            <!-- Contact Details -->
+            <div class="contact-details">
+
+                <p>
+                    <strong>Contact Customer Service</strong>
+                </p>
+
+                <p>
+                    <a href="mailto:support@bestcars.com">
+                        support@bestcars.com
+                    </a>
+                </p>
+
+
+                <p>
+                    <strong>Contact our National Advertising team</strong>
+                </p>
+
+                <p>
+                    <a href="mailto:NationalSales@bestcars.com">
+                        NationalSales@bestcars.com
+                    </a>
+                </p>
+
+
+                <p>
+                    <strong>Contact our Public Relations team</strong>
+                </p>
+
+                <p>
+                    <a href="mailto:PR@bestcars.com">
+                        PR@bestcars.com
+                    </a>
+                </p>
+
+
+                <p>
+                    <strong>Contact the bestcars.com offices</strong>
+                </p>
+
+                <p>
+                    312-611-1111
+                </p>
+
+
+                <p>
+                    <strong>Become a bestcars.com car dealer</strong>
+                </p>
+
+                <p>
+                    <a href="mailto:dealers@bestcars.com">
+                        Visit growwithbestcars.com
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="/static/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
